@@ -1,42 +1,67 @@
-<img src="https://drive.google.com/file/d/19YfiWm4eHXjkzTEDgfk65Mju6yPA2FzQ/view?usp=sharing" width="100%" />
+# Hey, I'm Diego 👋
 
-# ¡Hola! Soy Diego Barocio 👋  
-### Data Scientist | Emprendedor | Fundador de Biply y Gritt
+**Founder, curious builder, and professional overcomplicator of simple hobbies.**
 
-Apasionado por resolver problemas reales con datos, automatización e inteligencia artificial. Actualmente me desempeño como **Data Scientist en formación avanzada**, mientras lidero proyectos digitales desde **[Biply.io](https://www.biply.io)**, mi agencia enfocada en diseño web de alto rendimiento y automatización con IA.
+I've spent the last few years working with businesses, figuring out their problems, and building things to solve them.
 
----
+Somewhere along the way, I developed a love for APIs, automation, product analytics, and figuring out why things break.
 
-## 🚀 Actualmente estoy trabajando en:
+I enjoy working at the intersection of people, products, and technology.
 
-- 🔍 Modelos predictivos y análisis exploratorio con Python y SQL  
-- 🤖 Automatización de flujos de venta y análisis con inteligencia artificial  
-- 🛠️ Desarrollo de soluciones a medida para coaches, empresas y startups con herramientas como **Webflow**, **Make** y **Chatbase**
+I'm also a triathlete, which probably explains why I turn perfectly normal hobbies into unnecessarily complex projects.
 
----
+## Things I've built
 
-## 🧰 Herramientas y tecnologías que uso
+### 💪 [MamadOS](https://github.com/diegobarocio/mamadOS)
 
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-![SQL](https://img.shields.io/badge/-SQL-333333?style=flat&logo=mysql)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=power-bi&logoColor=black)
-![Webflow](https://img.shields.io/badge/-Webflow-000000?style=flat&logo=webflow)
-![Framer](https://img.shields.io/badge/-Framer-black?style=flat&logo=framer)
-![Make](https://img.shields.io/badge/-Make-000000?style=flat&logo=make)
+A pixel-art Tamagotchi powered by my real-life habits. My workouts, sleep, meals, and water intake keep a little guy named Beto alive.
 
----
+Underneath the pixels, there's an event-driven product with server-side analytics, Strava webhooks, native iOS widgets, and a shared game engine.
 
-## 📈 Mis estadísticas de GitHub
+`PostHog` `React` `SwiftUI` `Redis` `REST APIs`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=diegobarocio&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=diegobarocio&layout=compact&theme=radical)
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=diegobarocio&theme=radical)
+[Source code](https://github.com/diegobarocio/mamadOS) · [Live demo](https://mamados-rouge.vercel.app)
 
----
+### ⚡ [Super Fast Translator](https://github.com/diegobarocio/Super-Fast-Translator)
 
-## 📫 ¿Hablamos?
+I wanted to translate things on my Mac without constantly switching between apps. So I built a native translation tool that lets me do exactly that.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/diego-barocio/)
-[![Sitio web](https://img.shields.io/badge/-Biply.io-14aaf5?style=flat&logo=google-chrome)](https://www.biply.io)
-[![Agendar una llamada](https://img.shields.io/badge/-Agendar%20llamada-success?style=flat&logo=google-calendar)](https://calendar.app.google/FS6bYkH7JYqYvC2i9)
+`Swift` `macOS` `Open Source`
+
+[Source code](https://github.com/diegobarocio/Super-Fast-Translator)
+
+### 🎵 [Tidal Playlist Liker](https://github.com/diegobarocio/tidal-liker-automation)
+
+I had thousands of songs across different playlists and wanted them all in my favorites. Tidal didn't have a bulk-like button.
+
+Python did.
+
+`Python` `APIs` `Automation`
+
+[Source code](https://github.com/diegobarocio/tidal-liker-automation)
+
+### 🫀 [Heart Surgery Simulator](https://github.com/diegobarocio/heart-surgery-simulator)
+
+An interactive educational simulator exploring how software can make complex medical concepts easier to understand.
+
+`React` `Interactive UI` `Simulation`
+
+[Source code](https://github.com/diegobarocio/heart-surgery-simulator)
+
+## A little more about me
+
+- Built businesses from scratch and worked with 100+ clients.
+- Completed a Data Science bootcamp.
+- Enjoy digging into technical problems before asking someone else to solve them.
+- Believe that the best solution is often the simplest one that actually works.
+- Usually training for a triathlon or building something nobody asked for.
+
+## What I work with
+
+Python · SQL · JavaScript · REST APIs · Product Analytics · Automation
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/diego-barocio/) · [Biply](https://biply.io)
+
+📍 Mexico City, Mexico

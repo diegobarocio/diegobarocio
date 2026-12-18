@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/triathlon/swim.gif" alt="Diego Barocio — animated pixel art swimmer crossing an open-water course at sunrise" width="100%" />
+</p>
+
 # Hey, I'm Diego 👋
 
 **Founder, curious builder, and professional overcomplicator of simple hobbies.**
@@ -9,6 +13,10 @@ Somewhere along the way, I developed a love for APIs, automation, product analyt
 I enjoy working at the intersection of people, products, and technology.
 
 I'm also a triathlete, which probably explains why I turn perfectly normal hobbies into unnecessarily complex projects.
+
+<p align="center">
+  <img src="assets/triathlon/bike.gif" alt="Animated pixel art cyclist riding through a mountain landscape at sunset" width="100%" />
+</p>
 
 ## Things I've built
 
@@ -47,6 +55,10 @@ An interactive educational simulator exploring how software can make complex med
 `React` `Interactive UI` `Simulation`
 
 [Source code](https://github.com/diegobarocio/heart-surgery-simulator)
+
+<p align="center">
+  <img src="assets/triathlon/run.gif" alt="Animated pixel art runner approaching the finish line against the city skyline" width="100%" />
+</p>
 
 ## A little more about me
 

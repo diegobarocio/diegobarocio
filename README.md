@@ -9,7 +9,7 @@
   <br />
   <a href="https://github.com/diegobarocio/tidal-liker-automation"><img src="assets/arcade/tidal.gif" width="100%" alt="Checkpoint 3: Tidal Playlist Liker. I had thousands of songs across different playlists and wanted them all in my favorites. Tidal didn't have a bulk-like button. Python did. Python, APIs, automation. Source code." /></a>
   <br />
-  <a href="https://github.com/diegobarocio/heart-surgery-simulator"><img src="assets/arcade/heart.gif" width="100%" alt="Checkpoint 4: Heart Surgery Simulator. An interactive educational simulator exploring how software can make complex medical concepts easier to understand. React, interactive UI, simulation. Source code." /></a>
+  <a href="https://github.com/diegobarocio/heart-surgery-simulator"><img src="assets/arcade/heart.gif" width="100%" alt="Checkpoint 4: Heart Surgery Simulator. When I found out I needed heart surgery, I was pretty nervous. So I built a heart surgery simulator. I wanted to understand what I was about to go through, and building it was my way of calming my nerves before the operation. React, interactive UI, simulation. Source code." /></a>
   <br />
   <img src="assets/arcade/run.gif" width="100%" alt="Stage 3: Run — the last leg. A little more about me: Built businesses from scratch and worked with 100+ clients. Completed a Data Science bootcamp. Enjoy digging into technical problems before asking someone else to solve them. Believe that the best solution is often the simplest one that actually works. Usually training for a triathlon or building something nobody asked for. My toolkit: Python, SQL, JavaScript, REST APIs, product analytics, automation." />
   <br />
